@@ -81,7 +81,7 @@ A comparison of the GitHub and Kaggle datasets identified:
 
 - Both datasets contain 9,216 visit records.
 - Both contain 12 columns.
-- The two datasets share the same number of visit records and show substantial similarities in their analytical fields.
+- The datasets show substantial similarities in their analytical fields.
 - Differences were identified in some gender values.
 - The final column differs between the two datasets.
 
@@ -314,8 +314,9 @@ The Power BI project file is retained locally pending a separate review of embed
 | Dashboard development | Completed |
 | Dashboard validation | Completed |
 | Dashboard screenshots | Completed |
-| README documentation | Final review |
+| README documentation | Completed |
 | Source and licensing review | Completed with limitations |
+| GitHub repository setup | Completed |
 | Public release | Pending |
 
 ---
